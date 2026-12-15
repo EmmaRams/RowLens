@@ -1,0 +1,95 @@
+{
+  "epochs": 80,
+  "train": 16000,
+  "test_per_scenario": 2000,
+  "matched": {
+    "independence": {
+      "median": 1.323,
+      "p95": 35.662,
+      "p99": 150.948
+    },
+    "sample128": {
+      "median": 1.423,
+      "p95": 83,
+      "p99": 166.02
+    },
+    "setnet": {
+      "median": 1.181,
+      "p95": 2.053,
+      "p99": 3.448
+    },
+    "guarded": {
+      "median": 1.181,
+      "p95": 2.053,
+      "p99": 3.448
+    },
+    "max_correlation_change": 0.0471,
+    "worst_case": {
+      "ranges": [
+        [
+          27,
+          64
+        ],
+        [
+          84,
+          99
+        ],
+        [
+          0,
+          99
+        ],
+        [
+          1,
+          43
+        ]
+      ],
+      "predicted": 12.42,
+      "actual": 0
+    }
+  },
+  "shifted": {
+    "independence": {
+      "median": 1.309,
+      "p95": 17.338,
+      "p99": 67.917
+    },
+    "sample128": {
+      "median": 1.537,
+      "p95": 73,
+      "p99": 157.01
+    },
+    "setnet": {
+      "median": 1.508,
+      "p95": 46.943,
+      "p99": 152.938
+    },
+    "guarded": {
+      "median": 1.309,
+      "p95": 17.338,
+      "p99": 67.917
+    },
+    "max_correlation_change": 1.3622,
+    "worst_case": {
+      "ranges": [
+        [
+          0,
+          12
+        ],
+        [
+          82,
+          99
+        ],
+        [
+          0,
+          99
+        ],
+        [
+          0,
+          99
+        ]
+      ],
+      "predicted": 0,
+      "actual": 724
+    }
+  }
+}
